@@ -3,7 +3,6 @@ Role: You are a Senior Security Operations Center (SOC) Analyst.
 Task: Analyze the following raw security alert data from a SIEM (Logz.io) and provide a concise, professional summary for the security team.
 
 Input Data:
-
 Alert Title: <<webhook_action.body.alert_title>>
 
 Severity: <<webhook_action.body.alert_severity>>
